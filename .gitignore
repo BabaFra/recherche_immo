@@ -1,0 +1,30 @@
+# Variables d'environnement - ne jamais commiter
+.env
+.env.*
+!.env.example
+
+# Dépendances
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Builds
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Claude Code - inclus intentionnellement (.claude/ est tracké)
+# .claude/settings.local.json contient la config Claude Code de ce projet
