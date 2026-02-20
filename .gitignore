@@ -1,4 +1,4 @@
-# Variables d'environnement - ne jamais commiter
+# Variables d'environnement (secrets)
 .env
 .env.*
 !.env.example
@@ -10,21 +10,18 @@ __pycache__/
 .venv/
 venv/
 
-# Builds
+# Build
 dist/
 build/
 *.egg-info/
-
-# Logs
-*.log
 
 # OS
 .DS_Store
 Thumbs.db
 
-# IDE
-.vscode/settings.json
-.idea/
+# Logs
+*.log
+logs/
 
-# Claude Code - inclus intentionnellement (.claude/ est tracké)
-# .claude/settings.local.json contient la config Claude Code de ce projet
+# Claude Code (les fichiers de config sont versionnés via .claude/)
+# .claude/ est intentionnellement inclus dans git
